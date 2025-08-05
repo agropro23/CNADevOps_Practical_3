@@ -1,0 +1,38 @@
+# Core Database Configuration
+db:
+  redis:
+    emulate: true  # Use in-memory storage instead of Redis
+    namespace: EG
+
+# Security Configuration
+crypto:
+  cipherKey: your-secret-cipher-key-change-in-production
+  algorithm: aes256
+  saltRounds: 10
+
+# Session Configuration
+session:
+  secret: your-session-secret-change-in-production
+  resave: false
+  saveUninitialized: false
+  cookie:
+    maxAge: 3600000  # 1 hour
+
+# Rate Limiting Global Settings
+rateLimiting:
+  max: 1000
+  windowMs: 60000
+  skipSuccessfulRequests: false
+  skipFailedRequests: false
+
+# CORS Global Settings
+cors:
+  origin: true
+  credentials: true
+  methods: ['GET', 'POST', 'PUT', 'DELETE', 'OPTIONS']
+  allowedHeaders: ['Content-Type', 'Authorization', 'X-Requested-With']
+
+# Logging Configuration
+logging:
+  level: 'info'
+  format: 'combined'

@@ -1,0 +1,22 @@
+{
+  "name": "prac2",
+  "version": "1.0.0",
+  "main": "users.js",
+  "scripts": {
+    "start": "concurrently \"node users.js\" \"node books.js\" \"node books_gateway/books_gateway/server.js\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "body-parser": "^2.2.0",
+    "eg": "^0.0.0",
+    "express": "^5.1.0",
+    "express-gateway": "^1.16.11",
+    "concurrently": "^7.6.0"
+  },
+  "devDependencies": {
+    "concurrently": "^7.6.0"
+  }
+}
